@@ -10,7 +10,7 @@
       <Revision>2</Revision>
     </item>
   </items>
-  <chunks count="2">
+  <chunks count="1">
     <chunk name="Definition">
       <items count="1">
         <item name="plugin_version" type_name="gh_version" type_code="80">
@@ -77,7 +77,7 @@
                 <item name="Author" type_name="gh_string" type_code="10">Robert McNeel &amp; Associates</item>
                 <item name="Id" type_name="gh_guid" type_code="9">00000000-0000-0000-0000-000000000000</item>
                 <item name="Name" type_name="gh_string" type_code="10">Grasshopper</item>
-                <item name="Version" type_name="gh_string" type_code="10">8.28.26041.11001</item>
+                <item name="Version" type_name="gh_string" type_code="10">8.38.26343.13002</item>
               </items>
             </chunk>
             <chunk name="Library" index="1">
@@ -85,7 +85,7 @@
                 <item name="Author" type_name="gh_string" type_code="10">Robert McNeel &amp; Associates</item>
                 <item name="Id" type_name="gh_guid" type_code="9">00000000-0000-0000-0000-000000000000</item>
                 <item name="Name" type_name="gh_string" type_code="10">Grasshopper</item>
-                <item name="Version" type_name="gh_string" type_code="10">8.28.26041.11001</item>
+                <item name="Version" type_name="gh_string" type_code="10">8.38.26343.13002</item>
               </items>
             </chunk>
             <chunk name="Library" index="2">
@@ -125,9 +125,9 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>1064</X>
+                          <X>1069</X>
                           <Y>705</Y>
-                          <W>71</W>
+                          <W>62</W>
                           <H>64</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
@@ -150,13 +150,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1066</X>
+                              <X>1071</X>
                               <Y>707</Y>
-                              <W>21</W>
+                              <W>16</W>
                               <H>24</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1078</X>
+                              <X>1080.5</X>
                               <Y>719</Y>
                             </item>
                           </items>
@@ -179,11 +179,11 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1117</X>
                               <Y>707</Y>
-                              <W>16</W>
+                              <W>12</W>
                               <H>24</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1125</X>
+                              <X>1123</X>
                               <Y>719</Y>
                             </item>
                           </items>
@@ -212,9 +212,9 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>2068</X>
+                          <X>2072</X>
                           <Y>1471</Y>
-                          <W>107</W>
+                          <W>99</W>
                           <H>84</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
@@ -237,13 +237,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2070</X>
+                              <X>2074</X>
                               <Y>1473</Y>
-                              <W>37</W>
+                              <W>33</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2090</X>
+                              <X>2092</X>
                               <Y>1483</Y>
                             </item>
                           </items>
@@ -284,13 +284,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2070</X>
+                              <X>2074</X>
                               <Y>1493</Y>
-                              <W>37</W>
+                              <W>33</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2090</X>
+                              <X>2092</X>
                               <Y>1503</Y>
                             </item>
                           </items>
@@ -331,13 +331,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2070</X>
+                              <X>2074</X>
                               <Y>1513</Y>
-                              <W>37</W>
+                              <W>33</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2090</X>
+                              <X>2092</X>
                               <Y>1523</Y>
                             </item>
                           </items>
@@ -378,13 +378,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2070</X>
+                              <X>2074</X>
                               <Y>1533</Y>
-                              <W>37</W>
+                              <W>33</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2090</X>
+                              <X>2092</X>
                               <Y>1543</Y>
                             </item>
                           </items>
@@ -426,11 +426,11 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>2137</X>
                               <Y>1473</Y>
-                              <W>36</W>
+                              <W>32</W>
                               <H>80</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2155</X>
+                              <X>2153</X>
                               <Y>1513</Y>
                             </item>
                           </items>
@@ -487,7 +487,7 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                               <items count="4">
                                 <item name="EdgeIndex" type_name="gh_int32" type_code="3">-1</item>
                                 <item name="ON_Data" type_name="gh_bytearray" type_code="20">
-                                  <stream length="460">YmBkYGD4DwQgGgR4mIBEeFBGZl6+c35ubn6ejkJYalFxZn6erYWeERCZGZgY6hkaGhgY6ig4l+aUlBal2uallpYUJeboKASUJuVkJnunVobkZ6fm2ZqaGhlZGKZamiebm5qaGhuwgmyRARuu556an5taUlSpF5CfU5mTmZfqXFpUlsoCVMBeBrGQK7EoOSOzLNU4JZczvyA1L6+0KKmYJSWxJBGkiIODgwnkVgF1BgYjIF1TJszDyQxk8IOIUKBNTL/qmRg8oR77/Z+JQQTqx2dXrvu5v7wsuP8pg0Azo9IHvzm7b/8BygtC1QpwAIkHM5te/a6cdGCqzhPzyferDkD1MpzIsjg/26zmQN+uR9aFqi1w8YB0FkOnv+kHAhQ3iRcUVcLFDdZVnM5am3Og4c9Ufo1CMbh4y5H7LGVzGg7s/qH43K+r1gEmbnPY7fybHY0HFth9N30g4glXn9Pz6fb7np4Dn+Lsbn9bnQYXx+VOkB9gQKJQ9szq8+0OBrvOCTCnT3RweN4zU3vLdIcezpVzq10XOLDJTUlqjl3ioBxnc6HTabmD44+IK2/kVjmAQrL+wBXu//VMDTCzuJHMHQWjgDAAAAAA//8DAA==</stream>
+                                  <stream length="465">YmBkYGD4////fxANAjxMDAwM4UEZmXn5zvm5ufl5OgphqUXFmfl5thZ6xhZ6RmbGJsZ6hsYGBkY6Cs6lOSWlRam2eamlJUWJOToKAaVJOZnJ3qmVIfnZqXm2pqZGRhaGqZbmyeampqbGBqwgW2TAhuu5p+bnppYUVeoF5OdU5mTmpTqXFpWlsjAwMLCXQSzkSixKzsgsSzVOyeXML0jNyystSipmSUksSQQp4uDgYAK5VUCdgcGIgYGhaa4wDyczAwMDP4gIZWRgYPpVz8TgCfXY7/9MDCJQPz67ct3P/eVlwf1PGQSaGZU++M3ZffvPfyYGQahaAQ4GBoYHM5te/a6cdGCqzhPzyferDkD1MpzIsjg/26zmQN+uR9aFqi1w8YB0FkOnv+kHAhQ3iRcUVcLFDdZVnM5am3Og4c9Ufo1CMbh4y5H7LGVzGg7s/qH43K+r1gEmbnPY7fybHY0HFth9N30g4glXn9Pz6fb7np4Dn+Lsbn9bnQYXx+VOkB9gQKJQ9szq8+0OBrvOCTCnT3RweN4zU3vLdIcezpVzq10XOLDJTUlqjl3ioBxnc6HTabmD44+IK2/kVjmAQrL+wBXu//VMDTCzuAEAAAD//wMA</stream>
                                 </item>
                                 <item name="ON_Version" type_name="gh_int32" type_code="3">5</item>
                                 <item name="RefID" type_name="gh_guid" type_code="9">00000000-0000-0000-0000-000000000000</item>
@@ -497,7 +497,7 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                               <items count="4">
                                 <item name="EdgeIndex" type_name="gh_int32" type_code="3">-1</item>
                                 <item name="ON_Data" type_name="gh_bytearray" type_code="20">
-                                  <stream length="394">YmBkYGD4DwQgGgR4mIBEeFBGZl6+c35ubn6ejkJYalFxZn6erYWeERCZGZgY6hkaGhgY6ig4l+aUlBal2uallpYUJeboKASUJuVkJnunVobkZ6fm2ZqaGhlZGKZamiebm5qaGhuwgmwRBxuu556an5taUlSp51iU7FxaVJbKApRjL4PYxZVYlJyRWZZqnJLLmV+QmpdXWpRUzJKSWJIIUsTBwcEEcqaAOgODEZCuKRPm4WQGMvhBhC3QEqZf9UwMhlA//f7PxCAC9Z7WPuPzWzivCO7/zSDQzKj0YZrMucY/QPmfUHmBffPfHJ4yefqBvkMetZvvlTtAxRmU45gPKvx5v/9p5umO71Xz7WHiUP5+mDxMHDv4ANeHQ7xB0bDKecurOge5qyUZQb7zD3Bz8zxiuVQBd8fdQlnZzAvTD5zwTgjmUYw5ABPfc+WE3brN/QcEqlolkl6XwdXDgISuS8hvRUm4uM7XPxsMPVY4gELs2Zu3M//XMzXA5Ljxe2IUjEQAAAAA//8DAA==</stream>
+                                  <stream length="399">YmBkYGD4////fxANAjxMDAwM4UEZmXn5zvm5ufl5OgphqUXFmfl5thZ6xhZ6RmbGJsZ6hsYGBkY6Cs6lOSWlRam2eamlJUWJOToKAaVJOZnJ3qmVIfnZqXm2pqZGRhaGqZbmyeampqbGBqwgW8TBhuu5p+bnppYUVeo5FiU7lxaVpbIwMDCwl0Hs4kosSs7ILEs1TsnlzC9IzcsrLUoqZklJLEkEKeLg4GACOVNAnYHBiIGBoWmuMA8nMwMDAz+IsGVkYGD6Vc/EYAj10+//TAwiUO9p7TM+v4XziuD+3wwCzYxKH6bJnGv885+J4SdUXmDf/DeHp0yefqDvkEft5nvlDlBxBuU45oMKf97vf5p5uuN71Xx7mDiUvx8mDxPHDj7A9eEQb1A0rHLe8qrOQe5qSUaQ7/wD3Nw8j1guVcDdcbdQVjbzwvQDJ7wTgnkUYw7AxPdcOWG3bnP/AYGqVomk12Vw9TAgoesS8ltREi6u8/XPBkOPFQ6gEHv25u3M//VMDTA5bgAAAAD//wMA</stream>
                                 </item>
                                 <item name="ON_Version" type_name="gh_int32" type_code="3">5</item>
                                 <item name="RefID" type_name="gh_guid" type_code="9">00000000-0000-0000-0000-000000000000</item>
@@ -507,7 +507,7 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                               <items count="4">
                                 <item name="EdgeIndex" type_name="gh_int32" type_code="3">-1</item>
                                 <item name="ON_Data" type_name="gh_bytearray" type_code="20">
-                                  <stream length="476">YmBkYGD4DwQgGgR4mIBEeFBGZl6+c35ubn6ejkJYalFxZn6erYWeERCZGZgY6hkaGhgY6ig4l+aUlBal2uallpYUJeboKASUJuVkJnunVobkZ6fm2ZqaGhlZGKZamiebm5qaGhuwgmyRBBuu556an5taUlSp51dalFTsXFpUlsoClGUvg9jGlViUnJFZlmqcksuZX5CalwdSxZKSWJIIUsTBwcEEcqiAOgODEZCuKRPm4WQGMvhBxEugNUy/6pkY7kJ99fs/E4MI1IOSguvjArmvCO7/xyDQzKj0wUuqUvwPUH4pVK0AyAQQALmGC8pGgA/2GEIQ8f3oIjxAHCrSFvGtdPIBCN18ACYH5TtA5R0a5E62fDSY6xAC5i92yJq5/F1x8AqHerD4WodTgaW95uwboeo3O9y/Nk1565OtDmD3JR/gqd7i7pA4XZV/4+ZGB7gDnhytWtZt43Dk9pTII1FJcPEfmx/27Z5Q6PBg6X2FI0ts4W5a8fHevPJjNQ6bfy3KbCyqhas3mHjgSvm9jANMWRfFlTX74eIcIo3hqx40HjgmxDDVwrkHLu4wT+0g59bsA+dezr85S68A4R4quZM/e93u//VMDTA+N/YIGQWjYKgAAAAAAP//AwA=</stream>
+                                  <stream length="479">YmBkYGD4////fxANAjxMDAwM4UEZmXn5zvm5ufl5OgphqUXFmfl5thZ6xhZ6RmbGJsZ6hsYGBkY6Cs6lOSWlRam2eamlJUWJOToKAaVJOZnJ3qmVIfnZqXm2pqZGRhaGqZbmyeampqbGBqwgWyTBhuu5p+bnppYUVer5lRYlFTuXFpWlsjAwMLCXQWzjSixKzsgsSzVOyeXML0jNywOpYklJLEkEKeLg4GACOVRAnYHBiIGBoWmuMA8nMwMDAz+IeMnIwMD0q56J4S7UV7//MzGIQD0oKbg+LpD7iuD+fwwCzYxKH7ykKsX//GdiWApVKwAyAQRAruFiQAcf7DGEIOL70UV4GBgYQkXaIr6VTj4AoZsPwOSgfAeovEOD3MmWjwZzHULA/MUOWTOXvysOXuFQDxZf63AqsLTXnH0jVP1mh/vXpilvfbLVAey+5AM81VvcHRKnq/Jv3NzoAHfAk6NVy7ptHI7cnhJ5JCoJLv5j88O+3RMKHR4sva9wZIkt3E0rPt6bV36sxmHzr0WZjUW1cPUGEw9cKb+XcYAp66K4smY/XJxDpDF81YPGA8eEGKZaOPfAxR3mqR3k3Jp94NzL+Tdn6RUg3EMld/Jnr9v9v56pAcbnBgAAAP//AwA=</stream>
                                 </item>
                                 <item name="ON_Version" type_name="gh_int32" type_code="3">5</item>
                                 <item name="RefID" type_name="gh_guid" type_code="9">00000000-0000-0000-0000-000000000000</item>
@@ -633,7 +633,7 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                           <X>1739</X>
                           <Y>1647</Y>
-                          <W>146</W>
+                          <W>141</W>
                           <H>22</H>
                         </item>
                       </items>
@@ -795,9 +795,9 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>1735</X>
+                          <X>1758</X>
                           <Y>1472</Y>
-                          <W>170</W>
+                          <W>128</W>
                           <H>22</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
@@ -878,9 +878,9 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>1294</X>
+                          <X>1299</X>
                           <Y>1171</Y>
-                          <W>96</W>
+                          <W>87</W>
                           <H>164</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
@@ -902,13 +902,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1173</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1183</Y>
                             </item>
                           </items>
@@ -948,13 +948,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1193</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1203</Y>
                             </item>
                           </items>
@@ -994,13 +994,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1213</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1223</Y>
                             </item>
                           </items>
@@ -1040,13 +1040,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1233</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1243</Y>
                             </item>
                           </items>
@@ -1086,13 +1086,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1253</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1263</Y>
                             </item>
                           </items>
@@ -1132,13 +1132,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1273</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1283</Y>
                             </item>
                           </items>
@@ -1179,13 +1179,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1293</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1303</Y>
                             </item>
                           </items>
@@ -1226,13 +1226,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1313</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1323</Y>
                             </item>
                           </items>
@@ -1274,11 +1274,11 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1361</X>
                               <Y>1173</Y>
-                              <W>27</W>
+                              <W>23</W>
                               <H>160</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1374.5</X>
+                              <X>1372.5</X>
                               <Y>1253</Y>
                             </item>
                           </items>
@@ -1352,9 +1352,9 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>1294</X>
+                          <X>1299</X>
                           <Y>1420</Y>
-                          <W>96</W>
+                          <W>87</W>
                           <H>164</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
@@ -1377,13 +1377,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1422</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1432</Y>
                             </item>
                           </items>
@@ -1424,13 +1424,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1442</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1452</Y>
                             </item>
                           </items>
@@ -1471,13 +1471,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1462</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1472</Y>
                             </item>
                           </items>
@@ -1518,13 +1518,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1482</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1492</Y>
                             </item>
                           </items>
@@ -1564,13 +1564,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1502</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1512</Y>
                             </item>
                           </items>
@@ -1610,13 +1610,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1522</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1532</Y>
                             </item>
                           </items>
@@ -1656,13 +1656,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1542</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1552</Y>
                             </item>
                           </items>
@@ -1702,13 +1702,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1562</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1572</Y>
                             </item>
                           </items>
@@ -1750,11 +1750,11 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1361</X>
                               <Y>1422</Y>
-                              <W>27</W>
+                              <W>23</W>
                               <H>160</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1374.5</X>
+                              <X>1372.5</X>
                               <Y>1502</Y>
                             </item>
                           </items>
@@ -1872,9 +1872,9 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>1735</X>
+                          <X>1740</X>
                           <Y>1241</Y>
-                          <W>95</W>
+                          <W>86</W>
                           <H>124</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
@@ -1912,13 +1912,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                             <chunk name="Attributes">
                               <items count="2">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>1737</X>
+                                  <X>1742</X>
                                   <Y>1243</Y>
-                                  <W>21</W>
+                                  <W>16</W>
                                   <H>20</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>1749</X>
+                                  <X>1751.5</X>
                                   <Y>1253</Y>
                                 </item>
                               </items>
@@ -1941,13 +1941,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                             <chunk name="Attributes">
                               <items count="2">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>1737</X>
+                                  <X>1742</X>
                                   <Y>1263</Y>
-                                  <W>21</W>
+                                  <W>16</W>
                                   <H>20</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>1749</X>
+                                  <X>1751.5</X>
                                   <Y>1273</Y>
                                 </item>
                               </items>
@@ -1970,13 +1970,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                             <chunk name="Attributes">
                               <items count="2">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>1737</X>
+                                  <X>1742</X>
                                   <Y>1283</Y>
-                                  <W>21</W>
+                                  <W>16</W>
                                   <H>20</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>1749</X>
+                                  <X>1751.5</X>
                                   <Y>1293</Y>
                                 </item>
                               </items>
@@ -1999,13 +1999,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                             <chunk name="Attributes">
                               <items count="2">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>1737</X>
+                                  <X>1742</X>
                                   <Y>1303</Y>
-                                  <W>21</W>
+                                  <W>16</W>
                                   <H>20</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>1749</X>
+                                  <X>1751.5</X>
                                   <Y>1313</Y>
                                 </item>
                               </items>
@@ -2028,13 +2028,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                             <chunk name="Attributes">
                               <items count="2">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>1737</X>
+                                  <X>1742</X>
                                   <Y>1323</Y>
-                                  <W>21</W>
+                                  <W>16</W>
                                   <H>20</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>1749</X>
+                                  <X>1751.5</X>
                                   <Y>1333</Y>
                                 </item>
                               </items>
@@ -2057,13 +2057,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                             <chunk name="Attributes">
                               <items count="2">
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                                  <X>1737</X>
+                                  <X>1742</X>
                                   <Y>1343</Y>
-                                  <W>21</W>
+                                  <W>16</W>
                                   <H>20</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>1749</X>
+                                  <X>1751.5</X>
                                   <Y>1353</Y>
                                 </item>
                               </items>
@@ -2086,11 +2086,11 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                                 <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                                   <X>1788</X>
                                   <Y>1243</Y>
-                                  <W>40</W>
+                                  <W>36</W>
                                   <H>120</H>
                                 </item>
                                 <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                                  <X>1808</X>
+                                  <X>1806</X>
                                   <Y>1303</Y>
                                 </item>
                               </items>
@@ -2121,9 +2121,9 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>1294</X>
+                          <X>1299</X>
                           <Y>1676</Y>
-                          <W>96</W>
+                          <W>87</W>
                           <H>164</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
@@ -2145,13 +2145,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1678</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1688</Y>
                             </item>
                           </items>
@@ -2191,13 +2191,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1698</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1708</Y>
                             </item>
                           </items>
@@ -2237,13 +2237,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1718</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1728</Y>
                             </item>
                           </items>
@@ -2283,13 +2283,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1738</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1748</Y>
                             </item>
                           </items>
@@ -2329,13 +2329,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1758</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1768</Y>
                             </item>
                           </items>
@@ -2375,13 +2375,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1778</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1788</Y>
                             </item>
                           </items>
@@ -2421,13 +2421,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1798</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1808</Y>
                             </item>
                           </items>
@@ -2468,13 +2468,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1818</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1828</Y>
                             </item>
                           </items>
@@ -2516,11 +2516,11 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1361</X>
                               <Y>1678</Y>
-                              <W>27</W>
+                              <W>23</W>
                               <H>160</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1374.5</X>
+                              <X>1372.5</X>
                               <Y>1758</Y>
                             </item>
                           </items>
@@ -2594,9 +2594,9 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>1294</X>
+                          <X>1299</X>
                           <Y>1913</Y>
-                          <W>96</W>
+                          <W>87</W>
                           <H>164</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
@@ -2618,13 +2618,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1915</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1925</Y>
                             </item>
                           </items>
@@ -2664,13 +2664,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1935</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1945</Y>
                             </item>
                           </items>
@@ -2711,13 +2711,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1955</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1965</Y>
                             </item>
                           </items>
@@ -2757,13 +2757,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1975</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>1985</Y>
                             </item>
                           </items>
@@ -2803,13 +2803,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>1995</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2005</Y>
                             </item>
                           </items>
@@ -2849,13 +2849,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>2015</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2025</Y>
                             </item>
                           </items>
@@ -2895,13 +2895,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>2035</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2045</Y>
                             </item>
                           </items>
@@ -2942,13 +2942,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>2055</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2065</Y>
                             </item>
                           </items>
@@ -2990,11 +2990,11 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1361</X>
                               <Y>1915</Y>
-                              <W>27</W>
+                              <W>23</W>
                               <H>160</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1374.5</X>
+                              <X>1372.5</X>
                               <Y>1995</Y>
                             </item>
                           </items>
@@ -3210,9 +3210,9 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>1294</X>
+                          <X>1299</X>
                           <Y>2148</Y>
-                          <W>96</W>
+                          <W>87</W>
                           <H>164</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
@@ -3235,13 +3235,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>2150</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2160</Y>
                             </item>
                           </items>
@@ -3282,13 +3282,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>2170</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2180</Y>
                             </item>
                           </items>
@@ -3328,13 +3328,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>2190</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2200</Y>
                             </item>
                           </items>
@@ -3374,13 +3374,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>2210</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2220</Y>
                             </item>
                           </items>
@@ -3420,13 +3420,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>2230</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2240</Y>
                             </item>
                           </items>
@@ -3466,13 +3466,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>2250</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2260</Y>
                             </item>
                           </items>
@@ -3512,13 +3512,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>2270</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2280</Y>
                             </item>
                           </items>
@@ -3558,13 +3558,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>2290</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2300</Y>
                             </item>
                           </items>
@@ -3606,11 +3606,11 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1361</X>
                               <Y>2150</Y>
-                              <W>27</W>
+                              <W>23</W>
                               <H>160</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1374.5</X>
+                              <X>1372.5</X>
                               <Y>2230</Y>
                             </item>
                           </items>
@@ -3729,9 +3729,9 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>1294</X>
+                          <X>1299</X>
                           <Y>2383</Y>
-                          <W>96</W>
+                          <W>87</W>
                           <H>164</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
@@ -3753,13 +3753,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>2385</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2395</Y>
                             </item>
                           </items>
@@ -3799,13 +3799,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>2405</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2415</Y>
                             </item>
                           </items>
@@ -3845,13 +3845,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>2425</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2435</Y>
                             </item>
                           </items>
@@ -3891,13 +3891,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>2445</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2455</Y>
                             </item>
                           </items>
@@ -3937,13 +3937,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>2465</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2475</Y>
                             </item>
                           </items>
@@ -3983,13 +3983,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>2485</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2495</Y>
                             </item>
                           </items>
@@ -4030,13 +4030,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>2505</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2515</Y>
                             </item>
                           </items>
@@ -4077,13 +4077,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>1296</X>
+                              <X>1301</X>
                               <Y>2525</Y>
-                              <W>35</W>
+                              <W>30</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1315</X>
+                              <X>1317.5</X>
                               <Y>2535</Y>
                             </item>
                           </items>
@@ -4125,11 +4125,11 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>1361</X>
                               <Y>2385</Y>
-                              <W>27</W>
+                              <W>23</W>
                               <H>160</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>1374.5</X>
+                              <X>1372.5</X>
                               <Y>2465</Y>
                             </item>
                           </items>
@@ -4302,14 +4302,14 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                     <item name="RadialGridType" type_name="gh_int32" type_code="3">1</item>
                     <item name="StreetNetworkType" type_name="gh_int32" type_code="3">0</item>
                   </items>
-                  <chunks count="25">
+                  <chunks count="28">
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>2396</X>
-                          <Y>1098</Y>
-                          <W>121</W>
-                          <H>244</H>
+                          <X>2400</X>
+                          <Y>1068</Y>
+                          <W>111</W>
+                          <H>304</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                           <X>2457</X>
@@ -4331,14 +4331,14 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2398</X>
-                              <Y>1100</Y>
-                              <W>44</W>
+                              <X>2402</X>
+                              <Y>1070</Y>
+                              <W>40</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2421.5</X>
-                              <Y>1110</Y>
+                              <X>2423.5</X>
+                              <Y>1080</Y>
                             </item>
                           </items>
                         </chunk>
@@ -4357,14 +4357,14 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2398</X>
-                              <Y>1120</Y>
-                              <W>44</W>
+                              <X>2402</X>
+                              <Y>1090</Y>
+                              <W>40</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2421.5</X>
-                              <Y>1130</Y>
+                              <X>2423.5</X>
+                              <Y>1100</Y>
                             </item>
                           </items>
                         </chunk>
@@ -4404,14 +4404,14 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2398</X>
-                              <Y>1140</Y>
-                              <W>44</W>
+                              <X>2402</X>
+                              <Y>1110</Y>
+                              <W>40</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2421.5</X>
-                              <Y>1150</Y>
+                              <X>2423.5</X>
+                              <Y>1120</Y>
                             </item>
                           </items>
                         </chunk>
@@ -4451,14 +4451,14 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2398</X>
-                              <Y>1160</Y>
-                              <W>44</W>
+                              <X>2402</X>
+                              <Y>1130</Y>
+                              <W>40</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2421.5</X>
-                              <Y>1170</Y>
+                              <X>2423.5</X>
+                              <Y>1140</Y>
                             </item>
                           </items>
                         </chunk>
@@ -4499,14 +4499,14 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2398</X>
-                              <Y>1180</Y>
-                              <W>44</W>
+                              <X>2402</X>
+                              <Y>1150</Y>
+                              <W>40</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2421.5</X>
-                              <Y>1190</Y>
+                              <X>2423.5</X>
+                              <Y>1160</Y>
                             </item>
                           </items>
                         </chunk>
@@ -4526,14 +4526,14 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2398</X>
-                              <Y>1200</Y>
-                              <W>44</W>
+                              <X>2402</X>
+                              <Y>1170</Y>
+                              <W>40</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2421.5</X>
-                              <Y>1210</Y>
+                              <X>2423.5</X>
+                              <Y>1180</Y>
                             </item>
                           </items>
                         </chunk>
@@ -4572,14 +4572,14 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2398</X>
-                              <Y>1220</Y>
-                              <W>44</W>
+                              <X>2402</X>
+                              <Y>1190</Y>
+                              <W>40</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2421.5</X>
-                              <Y>1230</Y>
+                              <X>2423.5</X>
+                              <Y>1200</Y>
                             </item>
                           </items>
                         </chunk>
@@ -4619,14 +4619,14 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2398</X>
-                              <Y>1240</Y>
-                              <W>44</W>
+                              <X>2402</X>
+                              <Y>1210</Y>
+                              <W>40</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2421.5</X>
-                              <Y>1250</Y>
+                              <X>2423.5</X>
+                              <Y>1220</Y>
                             </item>
                           </items>
                         </chunk>
@@ -4646,14 +4646,14 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2398</X>
-                              <Y>1260</Y>
-                              <W>44</W>
+                              <X>2402</X>
+                              <Y>1230</Y>
+                              <W>40</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2421.5</X>
-                              <Y>1270</Y>
+                              <X>2423.5</X>
+                              <Y>1240</Y>
                             </item>
                           </items>
                         </chunk>
@@ -4692,14 +4692,14 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2398</X>
-                              <Y>1280</Y>
-                              <W>44</W>
+                              <X>2402</X>
+                              <Y>1250</Y>
+                              <W>40</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2421.5</X>
-                              <Y>1290</Y>
+                              <X>2423.5</X>
+                              <Y>1260</Y>
                             </item>
                           </items>
                         </chunk>
@@ -4742,14 +4742,14 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2398</X>
-                              <Y>1300</Y>
-                              <W>44</W>
+                              <X>2402</X>
+                              <Y>1270</Y>
+                              <W>40</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2421.5</X>
-                              <Y>1310</Y>
+                              <X>2423.5</X>
+                              <Y>1280</Y>
                             </item>
                           </items>
                         </chunk>
@@ -4769,16 +4769,115 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2398</X>
-                              <Y>1320</Y>
-                              <W>44</W>
+                              <X>2402</X>
+                              <Y>1290</Y>
+                              <W>40</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2421.5</X>
-                              <Y>1330</Y>
+                              <X>2423.5</X>
+                              <Y>1300</Y>
                             </item>
                           </items>
+                        </chunk>
+                      </chunks>
+                    </chunk>
+                    <chunk name="param_input" index="12">
+                      <items count="6">
+                        <item name="Description" type_name="gh_string" type_code="10">Optional target floor area ratio for the whole site (GFA / site area, the same measure as the FAR metric, typically 0.5 to 6). When set, each building's floor count is solved from its parcel's share of the target GFA instead of drawn at random, within the building config's MinFloors to MaxFloors. Floor area a building cannot take because of that range goes to the other buildings, so the target is missed only by whole-floor rounding or when it lies outside what the floor ranges allow. Leave empty to draw floors at random.</item>
+                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">a5e94edd-ecc6-4fb2-9720-7bbb88dc1e59</item>
+                        <item name="Name" type_name="gh_string" type_code="10">TargetFAR</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">FAR</item>
+                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                      </items>
+                      <chunks count="1">
+                        <chunk name="Attributes">
+                          <items count="2">
+                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                              <X>2402</X>
+                              <Y>1310</Y>
+                              <W>40</W>
+                              <H>20</H>
+                            </item>
+                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                              <X>2423.5</X>
+                              <Y>1320</Y>
+                            </item>
+                          </items>
+                        </chunk>
+                      </chunks>
+                    </chunk>
+                    <chunk name="param_input" index="13">
+                      <items count="7">
+                        <item name="Access" type_name="gh_int32" type_code="3">1</item>
+                        <item name="Description" type_name="gh_string" type_code="10">Optional density centres. With TargetFAR set, parcels nearer a hub receive a larger share of the target GFA and so more floors. Distance is measured in plan from the parcel centroid to the nearest hub. Ignored without TargetFAR.</item>
+                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">076b0b43-fed8-4589-ade5-607f1e646cc2</item>
+                        <item name="Name" type_name="gh_string" type_code="10">DensityHubs</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">Hubs</item>
+                        <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                      </items>
+                      <chunks count="1">
+                        <chunk name="Attributes">
+                          <items count="2">
+                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                              <X>2402</X>
+                              <Y>1330</Y>
+                              <W>40</W>
+                              <H>20</H>
+                            </item>
+                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                              <X>2423.5</X>
+                              <Y>1340</Y>
+                            </item>
+                          </items>
+                        </chunk>
+                      </chunks>
+                    </chunk>
+                    <chunk name="param_input" index="14">
+                      <items count="6">
+                        <item name="Description" type_name="gh_string" type_code="10">Target GFA per parcel area at the parcel nearest a hub, relative to the farthest one; linear with distance in between. 1 is uniform, below 1 makes the periphery denser. Only used with DensityHubs.</item>
+                        <item name="InstanceGuid" type_name="gh_guid" type_code="9">9859ce14-fc7d-4db0-8f8e-6709a116c5ee</item>
+                        <item name="Name" type_name="gh_string" type_code="10">HubDensityRatio</item>
+                        <item name="NickName" type_name="gh_string" type_code="10">HubR</item>
+                        <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                        <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                      </items>
+                      <chunks count="2">
+                        <chunk name="Attributes">
+                          <items count="2">
+                            <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                              <X>2402</X>
+                              <Y>1350</Y>
+                              <W>40</W>
+                              <H>20</H>
+                            </item>
+                            <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                              <X>2423.5</X>
+                              <Y>1360</Y>
+                            </item>
+                          </items>
+                        </chunk>
+                        <chunk name="PersistentData">
+                          <items count="1">
+                            <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                          </items>
+                          <chunks count="1">
+                            <chunk name="Branch" index="0">
+                              <items count="2">
+                                <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                                <item name="Path" type_name="gh_string" type_code="10">{0}</item>
+                              </items>
+                              <chunks count="1">
+                                <chunk name="Item" index="0">
+                                  <items count="1">
+                                    <item name="number" type_name="gh_double" type_code="6">3</item>
+                                  </items>
+                                </chunk>
+                              </chunks>
+                            </chunk>
+                          </chunks>
                         </chunk>
                       </chunks>
                     </chunk>
@@ -4797,13 +4896,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>2472</X>
-                              <Y>1100</Y>
-                              <W>43</W>
-                              <H>20</H>
+                              <Y>1070</Y>
+                              <W>37</W>
+                              <H>25</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2493.5</X>
-                              <Y>1110</Y>
+                              <X>2490.5</X>
+                              <Y>1082.5</Y>
                             </item>
                           </items>
                         </chunk>
@@ -4824,13 +4923,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>2472</X>
-                              <Y>1120</Y>
-                              <W>43</W>
-                              <H>20</H>
+                              <Y>1095</Y>
+                              <W>37</W>
+                              <H>25</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2493.5</X>
-                              <Y>1130</Y>
+                              <X>2490.5</X>
+                              <Y>1107.5</Y>
                             </item>
                           </items>
                         </chunk>
@@ -4851,13 +4950,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>2472</X>
-                              <Y>1140</Y>
-                              <W>43</W>
-                              <H>20</H>
+                              <Y>1120</Y>
+                              <W>37</W>
+                              <H>25</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2493.5</X>
-                              <Y>1150</Y>
+                              <X>2490.5</X>
+                              <Y>1132.5</Y>
                             </item>
                           </items>
                         </chunk>
@@ -4878,13 +4977,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>2472</X>
-                              <Y>1160</Y>
-                              <W>43</W>
-                              <H>20</H>
+                              <Y>1145</Y>
+                              <W>37</W>
+                              <H>25</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2493.5</X>
-                              <Y>1170</Y>
+                              <X>2490.5</X>
+                              <Y>1157.5</Y>
                             </item>
                           </items>
                         </chunk>
@@ -4905,13 +5004,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>2472</X>
-                              <Y>1180</Y>
-                              <W>43</W>
-                              <H>20</H>
+                              <Y>1170</Y>
+                              <W>37</W>
+                              <H>25</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2493.5</X>
-                              <Y>1190</Y>
+                              <X>2490.5</X>
+                              <Y>1182.5</Y>
                             </item>
                           </items>
                         </chunk>
@@ -4932,13 +5031,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>2472</X>
-                              <Y>1200</Y>
-                              <W>43</W>
-                              <H>20</H>
+                              <Y>1195</Y>
+                              <W>37</W>
+                              <H>25</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2493.5</X>
-                              <Y>1210</Y>
+                              <X>2490.5</X>
+                              <Y>1207.5</Y>
                             </item>
                           </items>
                         </chunk>
@@ -4960,12 +5059,12 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>2472</X>
                               <Y>1220</Y>
-                              <W>43</W>
-                              <H>20</H>
+                              <W>37</W>
+                              <H>25</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2493.5</X>
-                              <Y>1230</Y>
+                              <X>2490.5</X>
+                              <Y>1232.5</Y>
                             </item>
                           </items>
                         </chunk>
@@ -4986,13 +5085,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>2472</X>
-                              <Y>1240</Y>
-                              <W>43</W>
-                              <H>20</H>
+                              <Y>1245</Y>
+                              <W>37</W>
+                              <H>25</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2493.5</X>
-                              <Y>1250</Y>
+                              <X>2490.5</X>
+                              <Y>1257.5</Y>
                             </item>
                           </items>
                         </chunk>
@@ -5013,13 +5112,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>2472</X>
-                              <Y>1260</Y>
-                              <W>43</W>
-                              <H>20</H>
+                              <Y>1270</Y>
+                              <W>37</W>
+                              <H>25</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2493.5</X>
-                              <Y>1270</Y>
+                              <X>2490.5</X>
+                              <Y>1282.5</Y>
                             </item>
                           </items>
                         </chunk>
@@ -5039,13 +5138,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>2472</X>
-                              <Y>1280</Y>
-                              <W>43</W>
-                              <H>20</H>
+                              <Y>1295</Y>
+                              <W>37</W>
+                              <H>25</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2493.5</X>
-                              <Y>1290</Y>
+                              <X>2490.5</X>
+                              <Y>1307.5</Y>
                             </item>
                           </items>
                         </chunk>
@@ -5065,13 +5164,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>2472</X>
-                              <Y>1300</Y>
-                              <W>43</W>
-                              <H>20</H>
+                              <Y>1320</Y>
+                              <W>37</W>
+                              <H>25</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2493.5</X>
-                              <Y>1310</Y>
+                              <X>2490.5</X>
+                              <Y>1332.5</Y>
                             </item>
                           </items>
                         </chunk>
@@ -5091,13 +5190,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>2472</X>
-                              <Y>1320</Y>
-                              <W>43</W>
-                              <H>20</H>
+                              <Y>1345</Y>
+                              <W>37</W>
+                              <H>25</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2493.5</X>
-                              <Y>1330</Y>
+                              <X>2490.5</X>
+                              <Y>1357.5</Y>
                             </item>
                           </items>
                         </chunk>
@@ -5163,9 +5262,9 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>2752</X>
+                          <X>2758</X>
                           <Y>1207</Y>
-                          <W>48</W>
+                          <W>42</W>
                           <H>44</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
@@ -5189,13 +5288,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2754</X>
+                              <X>2760</X>
                               <Y>1209</Y>
-                              <W>17</W>
+                              <W>11</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2764</X>
+                              <X>2767</X>
                               <Y>1219</Y>
                             </item>
                           </items>
@@ -5216,13 +5315,13 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2754</X>
+                              <X>2760</X>
                               <Y>1229</Y>
-                              <W>17</W>
+                              <W>11</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2764</X>
+                              <X>2767</X>
                               <Y>1239</Y>
                             </item>
                           </items>
@@ -5287,7 +5386,7 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                           <X>2626</X>
                           <Y>1343</Y>
-                          <W>88</W>
+                          <W>86</W>
                           <H>20</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
@@ -5349,19 +5448,19 @@ Templates are synced from the Mycelium-Templates GitHub repository; your own fol
                       <Y>962.3209</Y>
                     </item>
                     <item name="Cb" type_name="gh_drawing_pointf" type_code="31">
-                      <X>1961.2134</X>
+                      <X>2049.331</X>
                       <Y>962.3209</Y>
                     </item>
                     <item name="Cc" type_name="gh_drawing_pointf" type_code="31">
-                      <X>1961.2134</X>
-                      <Y>1136.337</Y>
+                      <X>2049.331</X>
+                      <Y>1147.3981</Y>
                     </item>
                     <item name="Cd" type_name="gh_drawing_pointf" type_code="31">
                       <X>1724.0259</X>
-                      <Y>1136.337</Y>
+                      <Y>1147.3981</Y>
                     </item>
                     <item name="Description" type_name="gh_string" type_code="10">A quick note</item>
-                    <item name="Font" type_name="gh_string" type_code="10">Agency FB</item>
+                    <item name="Font" type_name="gh_string" type_code="10">Arial</item>
                     <item name="InstanceGuid" type_name="gh_guid" type_code="9">4b5230b6-ee6a-4cd2-9d99-1bc496273401</item>
                     <item name="Italic" type_name="gh_bool" type_code="1">false</item>
                     <item name="Name" type_name="gh_string" type_code="10">Scribble</item>
@@ -5384,8 +5483,8 @@ http://dx.doi.org/10.2139/ssrn.7265858</item>
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                           <X>1719.0259</X>
                           <Y>957.3209</Y>
-                          <W>247.1875</W>
-                          <H>184.01611</H>
+                          <W>335.30518</W>
+                          <H>195.07715</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
                           <X>1724.0259</X>
@@ -5440,9 +5539,9 @@ http://dx.doi.org/10.2139/ssrn.7265858</item>
                     <chunk name="Attributes">
                       <items count="2">
                         <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                          <X>2389</X>
+                          <X>2393</X>
                           <Y>1507</Y>
-                          <W>71</W>
+                          <W>63</W>
                           <H>144</H>
                         </item>
                         <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
@@ -5465,13 +5564,13 @@ http://dx.doi.org/10.2139/ssrn.7265858</item>
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2391</X>
+                              <X>2395</X>
                               <Y>1509</Y>
-                              <W>21</W>
+                              <W>17</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2403</X>
+                              <X>2405</X>
                               <Y>1519</Y>
                             </item>
                           </items>
@@ -5491,13 +5590,13 @@ http://dx.doi.org/10.2139/ssrn.7265858</item>
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2391</X>
+                              <X>2395</X>
                               <Y>1529</Y>
-                              <W>21</W>
+                              <W>17</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2403</X>
+                              <X>2405</X>
                               <Y>1539</Y>
                             </item>
                           </items>
@@ -5537,13 +5636,13 @@ http://dx.doi.org/10.2139/ssrn.7265858</item>
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2391</X>
+                              <X>2395</X>
                               <Y>1549</Y>
-                              <W>21</W>
+                              <W>17</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2403</X>
+                              <X>2405</X>
                               <Y>1559</Y>
                             </item>
                           </items>
@@ -5583,13 +5682,13 @@ http://dx.doi.org/10.2139/ssrn.7265858</item>
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2391</X>
+                              <X>2395</X>
                               <Y>1569</Y>
-                              <W>21</W>
+                              <W>17</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2403</X>
+                              <X>2405</X>
                               <Y>1579</Y>
                             </item>
                           </items>
@@ -5629,13 +5728,13 @@ http://dx.doi.org/10.2139/ssrn.7265858</item>
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2391</X>
+                              <X>2395</X>
                               <Y>1589</Y>
-                              <W>21</W>
+                              <W>17</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2403</X>
+                              <X>2405</X>
                               <Y>1599</Y>
                             </item>
                           </items>
@@ -5675,13 +5774,13 @@ http://dx.doi.org/10.2139/ssrn.7265858</item>
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2391</X>
+                              <X>2395</X>
                               <Y>1609</Y>
-                              <W>21</W>
+                              <W>17</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2403</X>
+                              <X>2405</X>
                               <Y>1619</Y>
                             </item>
                           </items>
@@ -5721,13 +5820,13 @@ http://dx.doi.org/10.2139/ssrn.7265858</item>
                         <chunk name="Attributes">
                           <items count="2">
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
-                              <X>2391</X>
+                              <X>2395</X>
                               <Y>1629</Y>
-                              <W>21</W>
+                              <W>17</W>
                               <H>20</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2403</X>
+                              <X>2405</X>
                               <Y>1639</Y>
                             </item>
                           </items>
@@ -5769,11 +5868,11 @@ http://dx.doi.org/10.2139/ssrn.7265858</item>
                             <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
                               <X>2442</X>
                               <Y>1509</Y>
-                              <W>16</W>
+                              <W>12</W>
                               <H>140</H>
                             </item>
                             <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
-                              <X>2450</X>
+                              <X>2448</X>
                               <Y>1579</Y>
                             </item>
                           </items>
@@ -5787,13 +5886,6 @@ http://dx.doi.org/10.2139/ssrn.7265858</item>
           </chunks>
         </chunk>
       </chunks>
-    </chunk>
-    <chunk name="Thumbnail">
-      <items count="1">
-        <item name="Thumbnail" type_name="gh_drawing_bitmap" type_code="37">
-          <bitmap length="13587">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</bitmap>
-        </item>
-      </items>
     </chunk>
   </chunks>
 </Archive>
